@@ -1,9 +1,3 @@
-
----
-
-### `itchio-uploader.sh` (script file)
-
-```bash
 #!/usr/bin/env bash
 #
 # Unity Build Automation → itch.io post-build script
